@@ -1,0 +1,472 @@
+[
+  {
+    "task_id": "mm_01",
+    "modality": "bar_chart_png",
+    "image": "images/mm_01_bar.png",
+    "license": "MIT (100% programmatic original)",
+    "is_synthetic_candidate": true,
+    "ground_truth": {
+      "max_category": "Gamma",
+      "max_value": 27,
+      "min_category": "Alpha"
+    },
+    "prompt": "Identify the highest-scoring category and its exact value from the bar chart.",
+    "reference_caption": "Highest category is Gamma with score 27.",
+    "valid_alt_caption": "Gamma leads all bars at 27 points.",
+    "flawed_hallucinated_caption": "Highest category is Alpha with score 52."
+  },
+  {
+    "task_id": "mm_02",
+    "modality": "bar_chart_png",
+    "image": "images/mm_02_bar.png",
+    "license": "MIT (100% programmatic original)",
+    "is_synthetic_candidate": true,
+    "ground_truth": {
+      "max_category": "Gamma",
+      "max_value": 34,
+      "min_category": "Alpha"
+    },
+    "prompt": "Identify the highest-scoring category and its exact value from the bar chart.",
+    "reference_caption": "Highest category is Gamma with score 34.",
+    "valid_alt_caption": "Gamma leads all bars at 34 points.",
+    "flawed_hallucinated_caption": "Highest category is Alpha with score 59."
+  },
+  {
+    "task_id": "mm_03",
+    "modality": "bar_chart_png",
+    "image": "images/mm_03_bar.png",
+    "license": "MIT (100% programmatic original)",
+    "is_synthetic_candidate": true,
+    "ground_truth": {
+      "max_category": "Beta",
+      "max_value": 30,
+      "min_category": "Alpha"
+    },
+    "prompt": "Identify the highest-scoring category and its exact value from the bar chart.",
+    "reference_caption": "Highest category is Beta with score 30.",
+    "valid_alt_caption": "Beta leads all bars at 30 points.",
+    "flawed_hallucinated_caption": "Highest category is Alpha with score 55."
+  },
+  {
+    "task_id": "mm_04",
+    "modality": "bar_chart_png",
+    "image": "images/mm_04_bar.png",
+    "license": "MIT (100% programmatic original)",
+    "is_synthetic_candidate": true,
+    "ground_truth": {
+      "max_category": "Gamma",
+      "max_value": 29,
+      "min_category": "Alpha"
+    },
+    "prompt": "Identify the highest-scoring category and its exact value from the bar chart.",
+    "reference_caption": "Highest category is Gamma with score 29.",
+    "valid_alt_caption": "Gamma leads all bars at 29 points.",
+    "flawed_hallucinated_caption": "Highest category is Alpha with score 54."
+  },
+  {
+    "task_id": "mm_05",
+    "modality": "bar_chart_png",
+    "image": "images/mm_05_bar.png",
+    "license": "MIT (100% programmatic original)",
+    "is_synthetic_candidate": true,
+    "ground_truth": {
+      "max_category": "Gamma",
+      "max_value": 36,
+      "min_category": "Delta"
+    },
+    "prompt": "Identify the highest-scoring category and its exact value from the bar chart.",
+    "reference_caption": "Highest category is Gamma with score 36.",
+    "valid_alt_caption": "Gamma leads all bars at 36 points.",
+    "flawed_hallucinated_caption": "Highest category is Delta with score 61."
+  },
+  {
+    "task_id": "mm_06",
+    "modality": "bar_chart_png",
+    "image": "images/mm_06_bar.png",
+    "license": "MIT (100% programmatic original)",
+    "is_synthetic_candidate": true,
+    "ground_truth": {
+      "max_category": "Beta",
+      "max_value": 28,
+      "min_category": "Delta"
+    },
+    "prompt": "Identify the highest-scoring category and its exact value from the bar chart.",
+    "reference_caption": "Highest category is Beta with score 28.",
+    "valid_alt_caption": "Beta leads all bars at 28 points.",
+    "flawed_hallucinated_caption": "Highest category is Delta with score 53."
+  },
+  {
+    "task_id": "mm_07",
+    "modality": "bar_chart_png",
+    "image": "images/mm_07_bar.png",
+    "license": "MIT (100% programmatic original)",
+    "is_synthetic_candidate": true,
+    "ground_truth": {
+      "max_category": "Gamma",
+      "max_value": 31,
+      "min_category": "Beta"
+    },
+    "prompt": "Identify the highest-scoring category and its exact value from the bar chart.",
+    "reference_caption": "Highest category is Gamma with score 31.",
+    "valid_alt_caption": "Gamma leads all bars at 31 points.",
+    "flawed_hallucinated_caption": "Highest category is Beta with score 56."
+  },
+  {
+    "task_id": "mm_08",
+    "modality": "bar_chart_png",
+    "image": "images/mm_08_bar.png",
+    "license": "MIT (100% programmatic original)",
+    "is_synthetic_candidate": true,
+    "ground_truth": {
+      "max_category": "Gamma",
+      "max_value": 38,
+      "min_category": "Beta"
+    },
+    "prompt": "Identify the highest-scoring category and its exact value from the bar chart.",
+    "reference_caption": "Highest category is Gamma with score 38.",
+    "valid_alt_caption": "Gamma leads all bars at 38 points.",
+    "flawed_hallucinated_caption": "Highest category is Beta with score 63."
+  },
+  {
+    "task_id": "mm_09",
+    "modality": "bar_chart_png",
+    "image": "images/mm_09_bar.png",
+    "license": "MIT (100% programmatic original)",
+    "is_synthetic_candidate": true,
+    "ground_truth": {
+      "max_category": "Alpha",
+      "max_value": 28,
+      "min_category": "Delta"
+    },
+    "prompt": "Identify the highest-scoring category and its exact value from the bar chart.",
+    "reference_caption": "Highest category is Alpha with score 28.",
+    "valid_alt_caption": "Alpha leads all bars at 28 points.",
+    "flawed_hallucinated_caption": "Highest category is Delta with score 53."
+  },
+  {
+    "task_id": "mm_10",
+    "modality": "bar_chart_png",
+    "image": "images/mm_10_bar.png",
+    "license": "MIT (100% programmatic original)",
+    "is_synthetic_candidate": true,
+    "ground_truth": {
+      "max_category": "Gamma",
+      "max_value": 33,
+      "min_category": "Delta"
+    },
+    "prompt": "Identify the highest-scoring category and its exact value from the bar chart.",
+    "reference_caption": "Highest category is Gamma with score 33.",
+    "valid_alt_caption": "Gamma leads all bars at 33 points.",
+    "flawed_hallucinated_caption": "Highest category is Delta with score 58."
+  },
+  {
+    "task_id": "mm_11",
+    "modality": "line_chart_png",
+    "image": "images/mm_11_line.png",
+    "license": "MIT (100% programmatic original)",
+    "is_synthetic_candidate": true,
+    "ground_truth": {
+      "direction": "increasing",
+      "start": 20,
+      "end": 36
+    },
+    "prompt": "State whether the trend is strictly increasing or decreasing and report the final period value.",
+    "reference_caption": "Trend is increasing, ending at 36 in period 5.",
+    "valid_alt_caption": "Values show a increasing slope reaching 36 at period 5.",
+    "flawed_hallucinated_caption": "Trend is decreasing, ending at 20 in period 5."
+  },
+  {
+    "task_id": "mm_12",
+    "modality": "line_chart_png",
+    "image": "images/mm_12_line.png",
+    "license": "MIT (100% programmatic original)",
+    "is_synthetic_candidate": true,
+    "ground_truth": {
+      "direction": "decreasing",
+      "start": 90,
+      "end": 70
+    },
+    "prompt": "State whether the trend is strictly increasing or decreasing and report the final period value.",
+    "reference_caption": "Trend is decreasing, ending at 70 in period 5.",
+    "valid_alt_caption": "Values show a decreasing slope reaching 70 at period 5.",
+    "flawed_hallucinated_caption": "Trend is increasing, ending at 90 in period 5."
+  },
+  {
+    "task_id": "mm_13",
+    "modality": "line_chart_png",
+    "image": "images/mm_13_line.png",
+    "license": "MIT (100% programmatic original)",
+    "is_synthetic_candidate": true,
+    "ground_truth": {
+      "direction": "increasing",
+      "start": 20,
+      "end": 44
+    },
+    "prompt": "State whether the trend is strictly increasing or decreasing and report the final period value.",
+    "reference_caption": "Trend is increasing, ending at 44 in period 5.",
+    "valid_alt_caption": "Values show a increasing slope reaching 44 at period 5.",
+    "flawed_hallucinated_caption": "Trend is decreasing, ending at 20 in period 5."
+  },
+  {
+    "task_id": "mm_14",
+    "modality": "line_chart_png",
+    "image": "images/mm_14_line.png",
+    "license": "MIT (100% programmatic original)",
+    "is_synthetic_candidate": true,
+    "ground_truth": {
+      "direction": "decreasing",
+      "start": 90,
+      "end": 62
+    },
+    "prompt": "State whether the trend is strictly increasing or decreasing and report the final period value.",
+    "reference_caption": "Trend is decreasing, ending at 62 in period 5.",
+    "valid_alt_caption": "Values show a decreasing slope reaching 62 at period 5.",
+    "flawed_hallucinated_caption": "Trend is increasing, ending at 90 in period 5."
+  },
+  {
+    "task_id": "mm_15",
+    "modality": "line_chart_png",
+    "image": "images/mm_15_line.png",
+    "license": "MIT (100% programmatic original)",
+    "is_synthetic_candidate": true,
+    "ground_truth": {
+      "direction": "increasing",
+      "start": 20,
+      "end": 52
+    },
+    "prompt": "State whether the trend is strictly increasing or decreasing and report the final period value.",
+    "reference_caption": "Trend is increasing, ending at 52 in period 5.",
+    "valid_alt_caption": "Values show a increasing slope reaching 52 at period 5.",
+    "flawed_hallucinated_caption": "Trend is decreasing, ending at 20 in period 5."
+  },
+  {
+    "task_id": "mm_16",
+    "modality": "line_chart_png",
+    "image": "images/mm_16_line.png",
+    "license": "MIT (100% programmatic original)",
+    "is_synthetic_candidate": true,
+    "ground_truth": {
+      "direction": "decreasing",
+      "start": 90,
+      "end": 54
+    },
+    "prompt": "State whether the trend is strictly increasing or decreasing and report the final period value.",
+    "reference_caption": "Trend is decreasing, ending at 54 in period 5.",
+    "valid_alt_caption": "Values show a decreasing slope reaching 54 at period 5.",
+    "flawed_hallucinated_caption": "Trend is increasing, ending at 90 in period 5."
+  },
+  {
+    "task_id": "mm_17",
+    "modality": "line_chart_png",
+    "image": "images/mm_17_line.png",
+    "license": "MIT (100% programmatic original)",
+    "is_synthetic_candidate": true,
+    "ground_truth": {
+      "direction": "increasing",
+      "start": 20,
+      "end": 60
+    },
+    "prompt": "State whether the trend is strictly increasing or decreasing and report the final period value.",
+    "reference_caption": "Trend is increasing, ending at 60 in period 5.",
+    "valid_alt_caption": "Values show a increasing slope reaching 60 at period 5.",
+    "flawed_hallucinated_caption": "Trend is decreasing, ending at 20 in period 5."
+  },
+  {
+    "task_id": "mm_18",
+    "modality": "line_chart_png",
+    "image": "images/mm_18_line.png",
+    "license": "MIT (100% programmatic original)",
+    "is_synthetic_candidate": true,
+    "ground_truth": {
+      "direction": "decreasing",
+      "start": 90,
+      "end": 46
+    },
+    "prompt": "State whether the trend is strictly increasing or decreasing and report the final period value.",
+    "reference_caption": "Trend is decreasing, ending at 46 in period 5.",
+    "valid_alt_caption": "Values show a decreasing slope reaching 46 at period 5.",
+    "flawed_hallucinated_caption": "Trend is increasing, ending at 90 in period 5."
+  },
+  {
+    "task_id": "mm_19",
+    "modality": "line_chart_png",
+    "image": "images/mm_19_line.png",
+    "license": "MIT (100% programmatic original)",
+    "is_synthetic_candidate": true,
+    "ground_truth": {
+      "direction": "increasing",
+      "start": 20,
+      "end": 68
+    },
+    "prompt": "State whether the trend is strictly increasing or decreasing and report the final period value.",
+    "reference_caption": "Trend is increasing, ending at 68 in period 5.",
+    "valid_alt_caption": "Values show a increasing slope reaching 68 at period 5.",
+    "flawed_hallucinated_caption": "Trend is decreasing, ending at 20 in period 5."
+  },
+  {
+    "task_id": "mm_20",
+    "modality": "line_chart_png",
+    "image": "images/mm_20_line.png",
+    "license": "MIT (100% programmatic original)",
+    "is_synthetic_candidate": true,
+    "ground_truth": {
+      "direction": "decreasing",
+      "start": 90,
+      "end": 38
+    },
+    "prompt": "State whether the trend is strictly increasing or decreasing and report the final period value.",
+    "reference_caption": "Trend is decreasing, ending at 38 in period 5.",
+    "valid_alt_caption": "Values show a decreasing slope reaching 38 at period 5.",
+    "flawed_hallucinated_caption": "Trend is increasing, ending at 90 in period 5."
+  },
+  {
+    "task_id": "mm_21",
+    "modality": "table_card_png",
+    "image": "images/mm_21_table.png",
+    "license": "MIT (100% programmatic original)",
+    "is_synthetic_candidate": true,
+    "ground_truth": {
+      "total": 195,
+      "cluster_a": 100
+    },
+    "prompt": "Transcribe Cluster A units and verify the Total row from the rendered table image.",
+    "reference_caption": "Cluster A is 100 and verified Total is 195.",
+    "valid_alt_caption": "Table reports Cluster A = 100, summing to Total = 195.",
+    "flawed_hallucinated_caption": "Cluster A is 100 and Total is 295."
+  },
+  {
+    "task_id": "mm_22",
+    "modality": "table_card_png",
+    "image": "images/mm_22_table.png",
+    "license": "MIT (100% programmatic original)",
+    "is_synthetic_candidate": true,
+    "ground_truth": {
+      "total": 370,
+      "cluster_a": 200
+    },
+    "prompt": "Transcribe Cluster A units and verify the Total row from the rendered table image.",
+    "reference_caption": "Cluster A is 200 and verified Total is 370.",
+    "valid_alt_caption": "Table reports Cluster A = 200, summing to Total = 370.",
+    "flawed_hallucinated_caption": "Cluster A is 200 and Total is 470."
+  },
+  {
+    "task_id": "mm_23",
+    "modality": "table_card_png",
+    "image": "images/mm_23_table.png",
+    "license": "MIT (100% programmatic original)",
+    "is_synthetic_candidate": true,
+    "ground_truth": {
+      "total": 545,
+      "cluster_a": 300
+    },
+    "prompt": "Transcribe Cluster A units and verify the Total row from the rendered table image.",
+    "reference_caption": "Cluster A is 300 and verified Total is 545.",
+    "valid_alt_caption": "Table reports Cluster A = 300, summing to Total = 545.",
+    "flawed_hallucinated_caption": "Cluster A is 300 and Total is 645."
+  },
+  {
+    "task_id": "mm_24",
+    "modality": "table_card_png",
+    "image": "images/mm_24_table.png",
+    "license": "MIT (100% programmatic original)",
+    "is_synthetic_candidate": true,
+    "ground_truth": {
+      "total": 720,
+      "cluster_a": 400
+    },
+    "prompt": "Transcribe Cluster A units and verify the Total row from the rendered table image.",
+    "reference_caption": "Cluster A is 400 and verified Total is 720.",
+    "valid_alt_caption": "Table reports Cluster A = 400, summing to Total = 720.",
+    "flawed_hallucinated_caption": "Cluster A is 400 and Total is 820."
+  },
+  {
+    "task_id": "mm_25",
+    "modality": "table_card_png",
+    "image": "images/mm_25_table.png",
+    "license": "MIT (100% programmatic original)",
+    "is_synthetic_candidate": true,
+    "ground_truth": {
+      "total": 895,
+      "cluster_a": 500
+    },
+    "prompt": "Transcribe Cluster A units and verify the Total row from the rendered table image.",
+    "reference_caption": "Cluster A is 500 and verified Total is 895.",
+    "valid_alt_caption": "Table reports Cluster A = 500, summing to Total = 895.",
+    "flawed_hallucinated_caption": "Cluster A is 500 and Total is 995."
+  },
+  {
+    "task_id": "mm_26",
+    "modality": "table_card_png",
+    "image": "images/mm_26_table.png",
+    "license": "MIT (100% programmatic original)",
+    "is_synthetic_candidate": true,
+    "ground_truth": {
+      "total": 1070,
+      "cluster_a": 600
+    },
+    "prompt": "Transcribe Cluster A units and verify the Total row from the rendered table image.",
+    "reference_caption": "Cluster A is 600 and verified Total is 1070.",
+    "valid_alt_caption": "Table reports Cluster A = 600, summing to Total = 1070.",
+    "flawed_hallucinated_caption": "Cluster A is 600 and Total is 1170."
+  },
+  {
+    "task_id": "mm_27",
+    "modality": "table_card_png",
+    "image": "images/mm_27_table.png",
+    "license": "MIT (100% programmatic original)",
+    "is_synthetic_candidate": true,
+    "ground_truth": {
+      "total": 1245,
+      "cluster_a": 700
+    },
+    "prompt": "Transcribe Cluster A units and verify the Total row from the rendered table image.",
+    "reference_caption": "Cluster A is 700 and verified Total is 1245.",
+    "valid_alt_caption": "Table reports Cluster A = 700, summing to Total = 1245.",
+    "flawed_hallucinated_caption": "Cluster A is 700 and Total is 1345."
+  },
+  {
+    "task_id": "mm_28",
+    "modality": "table_card_png",
+    "image": "images/mm_28_table.png",
+    "license": "MIT (100% programmatic original)",
+    "is_synthetic_candidate": true,
+    "ground_truth": {
+      "total": 1420,
+      "cluster_a": 800
+    },
+    "prompt": "Transcribe Cluster A units and verify the Total row from the rendered table image.",
+    "reference_caption": "Cluster A is 800 and verified Total is 1420.",
+    "valid_alt_caption": "Table reports Cluster A = 800, summing to Total = 1420.",
+    "flawed_hallucinated_caption": "Cluster A is 800 and Total is 1520."
+  },
+  {
+    "task_id": "mm_29",
+    "modality": "table_card_png",
+    "image": "images/mm_29_table.png",
+    "license": "MIT (100% programmatic original)",
+    "is_synthetic_candidate": true,
+    "ground_truth": {
+      "total": 1595,
+      "cluster_a": 900
+    },
+    "prompt": "Transcribe Cluster A units and verify the Total row from the rendered table image.",
+    "reference_caption": "Cluster A is 900 and verified Total is 1595.",
+    "valid_alt_caption": "Table reports Cluster A = 900, summing to Total = 1595.",
+    "flawed_hallucinated_caption": "Cluster A is 900 and Total is 1695."
+  },
+  {
+    "task_id": "mm_30",
+    "modality": "table_card_png",
+    "image": "images/mm_30_table.png",
+    "license": "MIT (100% programmatic original)",
+    "is_synthetic_candidate": true,
+    "ground_truth": {
+      "total": 1770,
+      "cluster_a": 1000
+    },
+    "prompt": "Transcribe Cluster A units and verify the Total row from the rendered table image.",
+    "reference_caption": "Cluster A is 1000 and verified Total is 1770.",
+    "valid_alt_caption": "Table reports Cluster A = 1000, summing to Total = 1770.",
+    "flawed_hallucinated_caption": "Cluster A is 1000 and Total is 1870."
+  }
+]

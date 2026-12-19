@@ -1,0 +1,98 @@
+[
+  {
+    "id": "stem_01",
+    "topic": "probability",
+    "prompt": "Disease prevalence 1%, sensitivity 95%, false-positive rate 5%. Compute P(Disease | Positive).",
+    "expected": 0.161017,
+    "tolerance": 1e-05,
+    "derivation": "Bayes: 0.0095 / (0.0095 + 0.0495) = 0.0095 / 0.059 = 0.161017"
+  },
+  {
+    "id": "stem_02",
+    "topic": "probability",
+    "prompt": "Fair coin tossed 10 times. Compute P(X >= 8 heads).",
+    "expected": 0.054688,
+    "tolerance": 1e-06,
+    "derivation": "(45 + 10 + 1) / 1024 = 56 / 1024 = 0.054688"
+  },
+  {
+    "id": "stem_03",
+    "topic": "probability",
+    "prompt": "2-state Markov chain P=[[0.8, 0.2], [0.4, 0.6]]. Compute stationary probability pi_0.",
+    "expected": 0.666667,
+    "tolerance": 1e-06,
+    "derivation": "0.2*pi_0 = 0.4*(1 - pi_0) => pi_0 = 2/3 = 0.666667"
+  },
+  {
+    "id": "stem_04",
+    "topic": "linear_algebra",
+    "prompt": "Matrix A=[[4, 1], [2, 3]]. Compute larger eigenvalue lambda_max.",
+    "expected": 5.0,
+    "tolerance": 1e-06,
+    "derivation": "char poly: lam^2 - 7*lam + 10 = (lam-5)(lam-2) => lambda_max = 5"
+  },
+  {
+    "id": "stem_05",
+    "topic": "linear_algebra",
+    "prompt": "Ordinary least-squares slope for points (1,2), (2,3), (3,5).",
+    "expected": 1.5,
+    "tolerance": 1e-06,
+    "derivation": "x_bar=2, y_bar=10/3; cov=( -1*(-4/3) + 0 + 1*(5/3) )=3; var=2 => slope=1.5"
+  },
+  {
+    "id": "stem_06",
+    "topic": "linear_algebra",
+    "prompt": "L2 norm of projection of v=(3,4) onto u=(1,0).",
+    "expected": 3.0,
+    "tolerance": 1e-06,
+    "derivation": "proj_u(v) = ((v.u)/(u.u))*u = (3,0), norm = 3"
+  },
+  {
+    "id": "stem_07",
+    "topic": "discrete_math",
+    "prompt": "Compute modular inverse d of e=7 modulo phi=40 (RSA keygen).",
+    "expected": 23,
+    "tolerance": 0,
+    "derivation": "7 * 23 = 161 = 4*40 + 1 => d = 23"
+  },
+  {
+    "id": "stem_08",
+    "topic": "discrete_math",
+    "prompt": "Compute number of derangements D_5 of 5 distinct items.",
+    "expected": 44,
+    "tolerance": 0,
+    "derivation": "5! * (1 - 1 + 1/2 - 1/6 + 1/24 - 1/120) = 120 * 44 / 120 = 44"
+  },
+  {
+    "id": "stem_09",
+    "topic": "discrete_math",
+    "prompt": "For T(n)=4T(n/2)+n, Master Theorem exponent p in Theta(n^p).",
+    "expected": 2.0,
+    "tolerance": 1e-06,
+    "derivation": "log_2(4) = 2 > 1 => Case 1 => Theta(n^2), p = 2"
+  },
+  {
+    "id": "stem_10",
+    "topic": "cs_algorithms",
+    "prompt": "Shortest path A->D in directed graph A-2->B, A-6->C, B-1->C, B-5->D, C-2->D.",
+    "expected": 5,
+    "tolerance": 0,
+    "derivation": "A->B (2) -> C (3) -> D (5) beats A->B->D (7) and A->C->D (8)"
+  },
+  {
+    "id": "stem_11",
+    "topic": "cs_systems",
+    "prompt": "Amdahl's Law: 80% parallelizable workload on 4 cores. Compute theoretical speedup.",
+    "expected": 2.5,
+    "tolerance": 1e-06,
+    "derivation": "1 / (0.2 + 0.2) = 2.5x"
+  },
+  {
+    "id": "stem_12",
+    "topic": "cs_systems",
+    "prompt": "Minimum height (edges from root to leaf) of a B-tree of order m=4 storing N=63 keys.",
+    "expected": 2,
+    "tolerance": 0,
+    "derivation": "Max keys at height h for order m=4 is m^(h+1)-1: h=2 gives 4^3 - 1 = 63 keys, so minimum height is 2."
+  }
+]
