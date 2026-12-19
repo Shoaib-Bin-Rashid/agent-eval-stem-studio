@@ -1,0 +1,14 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pytest numpy pillow matplotlib
+      - run: python scripts/build_agent_and_stem.py
+      - run: python scripts/build_multimodal_tasks.py
+      - run: pytest -v tests/
