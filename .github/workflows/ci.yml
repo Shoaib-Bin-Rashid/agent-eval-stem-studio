@@ -11,4 +11,6 @@ jobs:
       - run: pip install pytest numpy pillow matplotlib
       - run: python scripts/build_agent_and_stem.py
       - run: python scripts/build_multimodal_tasks.py
+      # The committed JSON task files must be exactly what the build scripts produce.
+      - run: git diff --exit-code -- tasks/agent_eval/tasks.json tasks/stem/stem_problems.json tasks/multimodal/manifest.json
       - run: pytest -v tests/
